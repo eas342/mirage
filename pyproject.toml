@@ -1,5 +1,5 @@
 # pyproject.toml
 [build-system]
-requires = ["setuptools>=38.2.5",
+requires = ["setuptools>=82.0.1",
 			"wheel",
 			"setuptools_scm"]
