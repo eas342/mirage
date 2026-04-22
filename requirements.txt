@@ -1,6 +1,6 @@
 asdf>=2.1.0
 astropy>=4.0
-astroquery>=0.3.8
+astroquery>=0.4.11
 batman-package>=2.4.6
 crds>=7.4.1
 grismconf>=1.24
