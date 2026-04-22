@@ -1,4 +1,4 @@
-asdf>=2.1.0
+asdf>=5.2.0
 astropy>=4.0
 astroquery>=0.3.8
 batman-package>=2.4.6
